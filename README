@@ -1,0 +1,37 @@
+# Checkpoint React - Debugging with React DevTools
+
+Checkpoint de débogage d'une application React à l'aide de l'extension React Developer Tools.
+
+## Aperçu
+
+Application composée de deux composants (Profile et Counter) inspectés et débogués avec React DevTools : vérification des props, du state, et correction des avertissements.
+
+## Stack technique
+
+- React
+- Vite
+- Tailwind CSS
+- React Developer Tools (extension navigateur)
+
+## Installation
+
+```bash
+git clone <url-du-repo>
+cd debug-checkpoint
+npm install
+```
+
+## Lancer le projet
+
+```bash
+npm run dev
+```
+
+## Processus de débogage
+
+1. Installation et ouverture de l'extension React Developer Tools
+2. Inspection de l'arbre de composants : `App` → `Profile` + `Counter`
+3. Vérification des props de `Profile` (`name`, `job`)
+4. Vérification du state de `Counter` (`count`) et de sa mise à jour au clic
+5. Correction d'un avertissement : import inutile de `React` supprimé (`import { Component } from "react"`)
+6. Vérification finale du bon fonctionnement de l'application
